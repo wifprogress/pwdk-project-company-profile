@@ -1,5 +1,5 @@
 import {
-  IoHomeOutline,
+  // IoHomeOutline,
   // IoMapOutline,
   // IoInformationCircleOutline,
   // IoHeartOutline,
