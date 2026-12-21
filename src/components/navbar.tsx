@@ -1,5 +1,5 @@
 import {
-  // IoHomeOutline,
+  IoHomeOutline,
   // IoMapOutline,
   // IoInformationCircleOutline,
   // IoHeartOutline,
@@ -14,7 +14,7 @@ export default function NavBar() {
   return (
     <>
       {/* NavBar container */}
-      <div className="flex justify-between bg-gray-200/80 items-center sticky top-0">
+      <div className="flex justify-between bg-white items-center sticky top-0">
         {/* Logo: left */}
         <div className="ml-5 flex items-center">
           <img
