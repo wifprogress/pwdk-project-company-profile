@@ -18,7 +18,7 @@ export default function HeroSection() {
         </button>
 
         <div className="w-full">
-          <img src="/home-isometric.svg" />
+          <img src="/home-isometric.svg" className="w-full" />
         </div>
       </div>
     </>

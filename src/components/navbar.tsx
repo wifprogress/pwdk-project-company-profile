@@ -30,7 +30,7 @@ export default function NavBar() {
         </div>
 
         {/* links: right */}
-        <div className="flex justify-between gap-10 mr-5 items-center">
+        <div className="hidden md:flex justify-between gap-10 mr-5 items-center">
           <span>All Paths</span>
           <span>About</span>
           <span>Community</span>
