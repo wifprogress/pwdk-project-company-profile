@@ -1,6 +1,7 @@
 import NavBar from "./components/navbar";
-import BadgeSection from "./components/section/Badge";
-import HeroSection from "./components/section/HeroSection";
+import BadgeSection from "./components/sections/Badge";
+import HeroSection from "./components/sections/HeroSection";
+import TestimonialsSection from "./components/sections/testimonials";
 
 export default function App() {
   return (
@@ -8,6 +9,7 @@ export default function App() {
       <NavBar />
       <HeroSection />
       <BadgeSection />
+      <TestimonialsSection />
     </>
   );
 }
