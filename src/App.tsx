@@ -1,6 +1,7 @@
 import NavBar from "./components/navbar";
 import BadgeSection from "./components/sections/Badge";
 import CallToAction from "./components/sections/CTA";
+import FooterSection from "./components/sections/footer";
 import HeroSection from "./components/sections/HeroSection";
 import TestimonialsSection from "./components/sections/testimonials";
 
@@ -12,6 +13,7 @@ export default function App() {
       <BadgeSection />
       <TestimonialsSection />
       <CallToAction />
+      <FooterSection />
     </>
   );
 }
